@@ -219,7 +219,7 @@ Cancel
 
 ### Step 3: Confirm Deletion
 
-Once selected, the entry is removed from storage.
+Once selected, you will be prompted to confirm deletion. Enter "y" for yes and "n" for no.
 
 A confirmation message appears:
 
