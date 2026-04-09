@@ -15,7 +15,7 @@ This release focuses on core time tracking and reporting functionality.
 
 # System Requirements
 
-* .NET 9.0 SDK or compatible version
+* .NET 10.0 SDK or compatible version
 * Console/Terminal environment
 * Spectre.Console library installed
 

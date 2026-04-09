@@ -6,7 +6,7 @@ This document is about how to replicate the development environment for this pro
 
 ## SDKs & Tools
 
-* Install .NET SDK Version 9 from [Microsoft's official page](https://dotnet.microsoft.com/en-us/download/dotnet/9.0)
+* Install .NET SDK Version 10 from [Microsoft's official page](https://dotnet.microsoft.com/en-us/download/dotnet/10.0)
 * Install Git from the official [Git Page](https://git-scm.com/install/) or through packages in your Linux distribution
 
 ## Clone the repository in your local
@@ -14,13 +14,13 @@ This document is about how to replicate the development environment for this pro
 Run the following command to clone it in your local:
 
 ```bash
-git clone git@github.com:coldicefisher/CS690-FinalProject2.git
+git clone git@github.com:coldicefisher/CS690-FinalProject4.git
 ```
 
 OR via https:
 
 ```bash
-git clone https://github.com/coldicefisher/CS690-FinalProject2.git
+git clone https://github.com/coldicefisher/CS690-FinalProject4.git
 ```
 
 ## Running
@@ -57,10 +57,10 @@ Change into the release directory:
 
 ```bash
 # IF you are in the TaskManager directory
-cd bin/Release/net9.0
+cd bin/Release/net10.0
 
 # IF you are not. cd into the cloned root directory and...
-cd TaskManager/bin/Release/net9.0
+cd TaskManager/bin/Release/net10.0
 ```
 
 Zip the files using:
@@ -77,7 +77,7 @@ Finally, create a new release in GitHub with the appropriate version number and 
 
 Version: 1.0.0
 Author: Jamey Harris
-Framework: .NET 9
+Framework: .NET 10
 Libraries:
 
 * Spectre.Console
@@ -85,7 +85,7 @@ Libraries:
 
 # Technology Stack
 
-Runtime: .NET 9
+Runtime: .NET 10
 Language: C#
 UI: Spectre.Console
 Data Storage: Local JSON
