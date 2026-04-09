@@ -75,7 +75,7 @@ Finally, create a new release in GitHub with the appropriate version number and 
 
 # Release
 
-Version: 1.0.0
+Version: 3.0.0
 Author: Jamey Harris
 Framework: .NET 10
 Libraries:
